@@ -1,6 +1,22 @@
 # PhotoBoard — Novità / What's new
 Storico delle versioni, dalla più recente. / Version history, newest first.
 
+## 4.0.15 — 2026-12-06
+
+**Lightroom Classic: PhotoBoard legge i cataloghi (solo lettura) con cartelle, raccolte e raccolte smart, mostra le foto come le hai sviluppate e rimanda a Lightroom stelle, etichette e parole chiave tramite un plugin. Miniature molto più veloci.**
+- **Cataloghi di Lightroom Classic**: Archivio › Importa catalogo di Lightroom Classic…, oppure scegliendo un catalogo quando crei un progetto. PhotoBoard legge una copia del catalogo: non modifica, non sposta e non cancella né il catalogo né le foto.
+- **Come in Lightroom**: nella Libreria la sezione «Lightroom Classic» con insiemi, raccolte e raccolte smart (le regole si applicano da sole); stelle, bandierine, etichette colore e parole chiave arrivano con le foto. Le foto si vedono come le hai sviluppate (ritaglio, bianco e nero, colori) grazie alle anteprime di Lightroom, girate come in Lightroom.
+- **Ritorno a Lightroom**: Archivio › Manda le modifiche a Lightroom… salva le modifiche fatte in PhotoBoard; il plugin di PhotoBoard per Lightroom (Archivio › Installa il plugin per Lightroom…) le applica con Libreria › Extra plug-in › «Leggi le modifiche di PhotoBoard…»: stelle, bandierine, etichette, parole chiave sotto «PhotoBoard», didascalie vuote. È Lightroom a scrivere nel suo catalogo, e tutto si annulla con Annulla.
+- **Nuovo progetto**: si sceglie se partire da una cartella di foto o da un catalogo di Lightroom.
+- **Miniature più veloci**: la Libreria tiene le miniature in memoria e le salva sul Mac (dalla seconda apertura arrivano subito anche da dischi esterni); per i RAW si usa l'anteprima già nel file e, per le foto di Lightroom, la più piccola anteprima che basta.
+
+*English* — **Lightroom Classic: PhotoBoard reads catalogs (read-only) with folders, collections and smart collections, shows the photos as you developed them, and sends stars, labels and keywords back to Lightroom through a plug-in. Much faster thumbnails.**
+- **Lightroom Classic catalogs**: File › Import Lightroom Classic catalog…, or pick a catalog when you create a project. PhotoBoard reads a copy of the catalog: it doesn't change, move or delete the catalog or the photos.
+- **Like in Lightroom**: in the Library, a “Lightroom Classic” section with collection sets, collections and smart collections (their rules apply by themselves); stars, flags, colour labels and keywords come with the photos. Photos look as you developed them (crop, black and white, colours) thanks to Lightroom's previews, rotated as in Lightroom.
+- **Back to Lightroom**: File › Send changes to Lightroom… saves the changes made in PhotoBoard; the PhotoBoard plug-in for Lightroom (File › Install the Lightroom plug-in…) applies them with Library › Plug-in Extras › “Read PhotoBoard changes…”: stars, flags, labels, keywords under “PhotoBoard”, empty captions. Lightroom itself writes to its catalog, and it all undoes with Undo.
+- **New project**: choose whether to start from a folder of photos or from a Lightroom catalog.
+- **Faster thumbnails**: the Library keeps thumbnails in memory and saves them on the Mac (from the second opening they appear at once, even from external drives); RAWs use the preview already in the file and, for Lightroom photos, the smallest preview that is big enough.
+
 ## 4.0.14 — 2026-11-12
 
 **Sul tavolo le foto non si sovrappongono più e le aree si allargano da sole; livelli sopra e sotto; «Mostra tutto» rispetta la barra in basso.**
