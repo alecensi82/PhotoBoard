@@ -1,6 +1,20 @@
 # PhotoBoard — Novità / What's new
 Storico delle versioni, dalla più recente. / Version history, newest first.
 
+## 4.0.16 — 2026-12-07
+
+**Lightroom sviluppa per PhotoBoard: le esportazioni usano i JPEG con le tue regolazioni; le foto di Lightroom si vedono sempre sviluppate.**
+- **Fai sviluppare a Lightroom…** (Archivio, o il menu «…» della sezione Lightroom nella Libreria): scegli le foto (selezione, Storyline, Post, Reportage, Zine, una raccolta o tutto il progetto) e la grandezza; in Lightroom Classic, Libreria › Extra plug-in › «Esporta per PhotoBoard…» le esporta in JPEG con le tue regolazioni. Tornando in PhotoBoard si collegano da sole. Il catalogo non cambia.
+- **Esportazioni a piena qualità**: PDF, Zine, post Instagram e pagina web usano i JPEG sviluppati da Lightroom; «Foto numerate in una cartella» copia il JPEG sviluppato (con il nome dell'originale) invece del RAW.
+- **Sempre sviluppate**: le foto di Lightroom non tornano più al RAW grezzo quando si ingrandiscono; si usa sempre l'anteprima di Lightroom (o il JPEG sviluppato). Il RAW si apre solo per le foto senza nessuna anteprima.
+- **Plugin per Lightroom 1.1**: reinstallalo da Archivio › Installa il plugin per Lightroom… per avere la nuova voce «Esporta per PhotoBoard…».
+
+*English* — **Lightroom develops for PhotoBoard: exports use the JPEGs with your adjustments; Lightroom photos always look developed.**
+- **Have Lightroom develop…** (File, or the “…” menu of the Lightroom section in the Library): choose the photos (selection, Storyline, Posts, Reportage, Zine, a collection or the whole project) and the size; in Lightroom Classic, Library › Plug-in Extras › “Export for PhotoBoard…” exports them to JPEG with your adjustments. Back in PhotoBoard they link up by themselves. The catalog doesn't change.
+- **Full-quality exports**: PDFs, zines, Instagram posts and the web page use the JPEGs developed by Lightroom; “Numbered photos in a folder” copies the developed JPEG (with the original's name) instead of the RAW.
+- **Always developed**: Lightroom photos no longer fall back to the plain RAW when enlarged; Lightroom's preview (or the developed JPEG) is always used. The RAW is opened only for photos without any preview.
+- **Lightroom plug-in 1.1**: reinstall it from File › Install the Lightroom plug-in… to get the new “Export for PhotoBoard…” item.
+
 ## 4.0.15 — 2026-12-06
 
 **Lightroom Classic: PhotoBoard legge i cataloghi (solo lettura) con cartelle, raccolte e raccolte smart, mostra le foto come le hai sviluppate e rimanda a Lightroom stelle, etichette e parole chiave tramite un plugin. Miniature molto più veloci.**
