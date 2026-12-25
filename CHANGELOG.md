@@ -1,6 +1,26 @@
 # PhotoBoard — Novità / What's new
 Storico delle versioni, dalla più recente. / Version history, newest first.
 
+## 4.0.17 — 2026-12-25
+
+**Analisi più precisa, più fluidità e animazioni, aspetto rifinito, e una revisione completa dell'interfaccia: finestre piccole, leggibilità e comandi sempre a portata di mano.**
+- **Analisi**: riconosce persone e oggetti e dice dove va lo sguardo («Lo sguardo va subito alla persona a destra»); molti meno falsi avvisi su soggetto poco staccato, orizzonte storto e luce dura. Se una foto non è raggiungibile compare un avviso.
+- **Più fluida**: selezionare una foto, mandare molte foto al tavolo e aprire Confronta bloccano l'app per molto meno tempo; foto, grafici e pannelli cambiano con animazioni morbide (rispettano «Riduci movimento» di macOS).
+- **Aspetto**: pulsanti, menu, selettori e cursori hanno lo stesso stile in tutta l'app, e Impostazioni, Guida, Commenti e Analisi seguono lo stile scelto.
+- **Finestre piccole**: barre e colonne si adattano; le viste restano sempre raggiungibili, e le cartelle della Libreria e le facciate dello Zine si aprono da un pulsante. Le Impostazioni non sono più alte dello schermo: si scorrono.
+- **Più leggibile**: note, conteggi e nomi dei file hanno più contrasto, soprattutto con lo sfondo grigio e con Notte. Molti pulsanti con la sola icona ora hanno un nome per VoiceOver.
+- **Storyline**: le azioni principali hanno il nome, le altre stanno in «Altro»; i filtri dell'archivio occupano una riga quando c'è spazio.
+- **Dettagli**: «Togli il filtro» quando le stelle nascondono tutto, un invito a importare quando la Libreria è vuota, il pannello «Comandi» chiuso al primo avvio.
+
+*English* — **More accurate analysis, smoother performance and animations, a refined look, and a full interface review: small windows, legibility and commands always within reach.**
+- **Analysis**: it recognises people and objects and tells where the eye goes (“The eye goes straight to the person on the right”); far fewer false warnings about weak separation, tilted horizon and hard light. If a photo can't be reached, a notice appears.
+- **Smoother**: selecting a photo, sending many photos to the table and opening Compare block the app for much less time; photos, charts and panels change with soft animations (they respect macOS “Reduce motion”).
+- **Look**: buttons, menus, selectors and sliders share the same style throughout the app, and Settings, Guide, Comments and Analysis follow the chosen style.
+- **Small windows**: bars and columns adapt; the views always stay reachable, and the Library folders and Zine pages open from a button. Settings are no longer taller than the screen: they scroll.
+- **More legible**: notes, counts and file names have more contrast, especially on the grey background and with Night. Many icon-only buttons now have a VoiceOver name.
+- **Storyline**: the main actions show their name, the others are under “More”; the archive filters take one row when there is room.
+- **Details**: “Remove filter” when the stars hide everything, an invitation to import when the Library is empty, the “Commands” panel closed on first launch.
+
 ## 4.0.16 — 2026-12-07
 
 **Lightroom sviluppa per PhotoBoard: le esportazioni usano i JPEG con le tue regolazioni; le foto di Lightroom si vedono sempre sviluppate.**
