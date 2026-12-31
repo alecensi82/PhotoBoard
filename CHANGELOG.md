@@ -1,6 +1,20 @@
 # PhotoBoard — Novità / What's new
 Storico delle versioni, dalla più recente. / Version history, newest first.
 
+## 4.0.18 — 2026-12-31
+
+**Il tasto destro non blocca più l'app, un progetto di esempio per chi inizia, e nel Reportage ogni foto ha scritto il suo ruolo.**
+- **Tasto destro**: scegliere una voce dal menu (per esempio «Foto forte» nel Reportage) poteva bloccare l'app con la rotella. Corretto nel Reportage, nella Storyline e in tutti gli altri menu del tasto destro.
+- **Reportage**: anche le foto di racconto portano scritto il ruolo sotto l'immagine, come quelle forti e di passaggio; lo stesso nei provini a contatto.
+- **Progetto di esempio**: al primo avvio puoi aprire un progetto con sette foto, due aree e le stelle, per provare subito le viste.
+- **Versione inglese**: nelle finestre di conferma il pulsante per rinunciare ora si chiama «Cancel», non «Undo».
+
+*English* — **Right-clicking no longer freezes the app, a sample project for newcomers, and in Reportage every photo shows its role.**
+- **Right-click**: choosing an item from the menu (for example “Key image” in Reportage) could freeze the app with the spinning wheel. Fixed in Reportage, in Storyline and in every other right-click menu.
+- **Reportage**: story photos also show their role under the image, like key images and transitions; the same goes for contact sheets.
+- **Sample project**: on first launch you can open a project with seven photos, two areas and stars, to try the views right away.
+- **English version**: in confirmation windows the button to back out is now called “Cancel”, not “Undo”.
+
 ## 4.0.17 — 2026-12-25
 
 **Analisi più precisa, più fluidità e animazioni, aspetto rifinito, e una revisione completa dell'interfaccia: finestre piccole, leggibilità e comandi sempre a portata di mano.**
